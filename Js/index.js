@@ -24,9 +24,9 @@ function mostrar(personajes) {
         adicionarTagAContenedor(img, card)
         adicionarTagAContenedor(nombre, card)
         adicionarTagAContenedor(ki, card)
-        card.onclick = function() {
-            location.href = "personaje.html?id=" + p.id
-        }
+      card.onclick = function() {
+    location.href = "html/personaje.html?id=" + p.id;
+}
         adicionarTagAContenedor(card, contenedor)
     })
 }
